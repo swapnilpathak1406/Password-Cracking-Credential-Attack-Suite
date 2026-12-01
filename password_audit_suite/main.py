@@ -3,7 +3,7 @@ from brute_force_simulator import brute_force
 from password_strength import strength_rating
 from hash_utils import hash_password
 from report_generator import generate_report
-
+#Maim file for the product #
 users = {
     "user1": "password123",
     "user2": "admin"
